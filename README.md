@@ -1,6 +1,6 @@
 # first-pr-practice
 
-A tiny math helper library, created to practice openning and merging pull requests on GitHub.
+A tiny math helper library, created to practice opening and merging pull requests on GitHub.
 
 ## Usage
 
